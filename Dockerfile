@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk --no-cache add ca-certificates=20260909-r0 \
     && apk --no-cache add curl=8.22.0-r0 \
